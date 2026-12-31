@@ -2,15 +2,15 @@
 
 ## Workflow
 
-*TODO: upload your workflow JSON (n8n workflow menu > Download), with the path changed to `stock-tools-yourfirstname`, then write its file name here*
+*TODO: upload your workflow JSON (n8n workflow menu > Download), then write its file name here*
 
-## ChatGPT's tool list
+## Claude Code's tool list
 
-*TODO: upload a screenshot of the tools ChatGPT listed from your `stock-tools` plugin, then write its file name here*
+*TODO: upload a screenshot of the tools Claude Code listed from `meeting-tools`, with your token out of sight, then write its file name here*
 
 ## Transcript
 
-*TODO: paste the step 10 prompt and OpenCode's answer*
+*TODO: paste the step 10 prompt and Claude Code's answer*
 
 ## Proof
 
@@ -18,5 +18,5 @@
 
 ---
 
-Exercise: https://yannklein.github.io/ai-champion-course/day-2-backend-automation/exercises/05-n8n-mcp-server.html  
-Solution: https://yannklein.github.io/ai-champion-course/day-2-backend-automation/solutions/05-n8n-mcp-server.html
+Exercise: https://ai-champion.yannklein.dev/day-2-backend-automation/exercises/05-n8n-mcp-server.html  
+Solution: https://ai-champion.yannklein.dev/day-2-backend-automation/solutions/05-n8n-mcp-server.html
