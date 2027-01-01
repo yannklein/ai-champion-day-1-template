@@ -34,9 +34,10 @@ a config file or a screenshot, check it for secrets first.
 - [`day-1-foundations/01-course-project-setup/`](day-1-foundations/01-course-project-setup/)
 - [`day-1-foundations/02-define-the-brief/`](day-1-foundations/02-define-the-brief/)
 - [`day-1-foundations/03-prompt-and-build/`](day-1-foundations/03-prompt-and-build/)
-- [`day-1-foundations/04-meeting-notes-skill/`](day-1-foundations/04-meeting-notes-skill/)
-- [`day-1-foundations/05-calendar-mcp/`](day-1-foundations/05-calendar-mcp/)
 - [`day-1-foundations/06-test-and-harden/`](day-1-foundations/06-test-and-harden/) (optional)
+
+Exercises 4 and 5 have no folder: the skill you build is saved in your Claude
+account.
 
 Instructions: https://ai-champion.yannklein.dev/day-1-foundations/
 
